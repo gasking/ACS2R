@@ -23,12 +23,12 @@
 <p style="text-align: justify;"><strong>Low-light remote sensing image restoration is particularly challenging due to variations in ground sampling distance (GSD), sensor-dependent noise, and the large spatial extent of Earth observation imagery. These factors complicate the recovery of consistent object appearance and fine-grained structures, particularly in scenes containing densely distributed buildings and extensive textures. Moreover, weak structural responses are susceptible to illumination-induced interference and noise, making simultaneous appearance correction and detail restoration challenging. To address these challenges, we propose an Appearance-Conditioned Spectral-Spatial Restoration framework (ACS2R) that integrates coarse appearance guidance with feature-level residual refinement. Specifically, ACS2R first performs approximation-domain appearance modeling through discrete wavelet decomposition. A Progressive Luminance Adaptive Enhancement (PLAE) estimates an image-adaptive correction factor to adjust coarse luminance responses, while a Decoupled Degradation Interaction (D2I) facilitates interactions between the original and adjusted approximation features to refine coarse appearance representations. The resulting appearance guidance is then jointly encoded with the original low-light image for subsequent spectral-spatial restoration. An Adaptive Gaussian Kernel Denoising (AGKD) employs learnable Gaussian-shaped Fourier-domain weighting to modulate residual spectral responses, while a Multi-Scale Global Color Correction (MS2C) aggregates multi-scale spatial context to refine structural details and chromatic consistency. The complementary features are fused to reconstruct the enhanced image. Extensive experiments on low-light remote sensing benchmarks, real-world cross-domain remote sensing datasets, and natural-scene low-light datasets demonstrate the effectiveness of ACS2R in restoration accuracy, visual quality, and cross-domain generalization. Code is available at:  ACS2R.</strong></p>
 
 <div align="center">
-  <img src="figures/Motivation.png" height=600" width="800">
+  <img src="figures/Motivation.png" height=1300" width="1000">
 </div>
 
 ## Overframe
 <div align="center">
-  <img src="figures/Overframe.png" height="200" width="2900">
+  <img src="figures/Overframe.png" height="800" width="1000">
 </div>
 
 
@@ -66,7 +66,7 @@ on two low-light remote sensing datasets: DarkRS, containing 86 images, and U3D,
 ## *Results*
 ### *Result on the iSAID and iSAID(High-Pixel) Datasets*
 <div align="center">
-  <img src="./figures/ISAID.png" height="350" width="600">
+  <img src="./figures/ISAID.png" height="400" width="600">
 </div>
 
 
@@ -78,37 +78,37 @@ on two low-light remote sensing datasets: DarkRS, containing 86 images, and U3D,
 
 ### *Result on the LOLV1 Datasets*
 <div align="center">
-  <img src="./figures/LOLV1.png" height="350" width="600">
+  <img src="./figures/LOLV1.png" height="450" width="500">
 </div>
 
 
 
 ### *Visualization results of various state-of-the-art methods on the LOLv1  dataset.* 
 <div align="center">
-  <img src="./figures/LOLV1-vis.png" height="250" width="800">
+  <img src="./figures/LOLV1-vis.png" height="400" width="500">
 </div>
 
 
 ### *Result on the LSRW (Huawei and Nikon) Datasets*
 <div align="center">
-  <img src="./figures/LSRW.png" height="300" width="600">
+  <img src="./figures/LSRW.png" height="400" width="500">
 </div>
 
 
 
 ### *Visualization results of various state-of-the-art methods on the LSRW-Huawei  dataset.* 
 <div align="center">
-  <img src="./figures/Huawei-vis.png" height="200" width="800">
+  <img src="./figures/Huawei-vis.png" height="400" width="800">
 </div>
 
 ### *Visualization results of various state-of-the-art methods on the LSRW-Nikon  dataset.* 
 <div align="center">
-  <img src="./figures/nikon-vis.png" height="150" width="600">
+  <img src="./figures/nikon-vis.png" height="400" width="800">
 </div>
 
 ### *Visualization results of various state-of-the-art methods on the U3D and Darks dataset.* 
 <div align="center">
-  <img src="./figures/RSG.png" height="400" width=1000">
+  <img src="./figures/RSG.png" height="1000" width=1200">
 </div>
 
 ## Ablation Study
